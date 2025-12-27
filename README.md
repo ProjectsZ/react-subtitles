@@ -41,3 +41,9 @@ Luego abre tu navegador en `http://localhost:5173`
 - **Error**: Error encontrado
 - **Info**: Información general
 - **Success**: Éxito en la operación
+
+## Copyright
+
+© 2025 Fred Pizarro.
+
+This project is open source and free to use, modify, and distribute. You are welcome to copy, modify, and use this software for any purpose, including commercial use, as long as you include the original copyright notice and give appropriate credit to the original author. 
