@@ -1,0 +1,171 @@
+// variables
+@use 'sass:color';
+@use '../assets/css/variables' as *;
+
+.log-viewer {
+  background: $darker-bg;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: $darkest-bg;
+  border-bottom: 1px solid $border-dark;
+
+  h2 {
+    color: $text-white;
+    font-size: 1.2rem;
+    font-weight: $weight-semibold;
+  }
+}
+
+.clear-button {
+  background: $primary-color;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s;
+
+  &:hover {
+    background: color.adjust($primary-color, $lightness: -10%);
+  }
+}
+
+.log-container {
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 10px;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $darker-bg;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+
+    &:hover {
+      background: #666;
+    }
+  }
+}
+
+.log-empty {
+  padding: 40px;
+  text-align: center;
+  color: $text-dark-muted;
+}
+
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.log-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: $hover-bg-dark;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  transition: background 0.2s;
+
+  &:hover {
+    background: $hover-bg-light;
+  }
+}
+
+.log-date {
+  color: $text-dark-muted;
+  font-weight: $weight-medium;
+  min-width: 100px;
+}
+
+.log-type {
+  font-weight: 600;
+  min-width: 120px;
+
+  &.type-parsing {
+    color: $type-parsing;
+  }
+
+  &.type-validation {
+    color: $type-validation;
+  }
+
+  &.type-format {
+    color: $type-format;
+  }
+
+  &.type-timing {
+    color: $type-timing;
+  }
+
+  &.type-error {
+    color: $type-error;
+  }
+
+  &.type-success {
+    color: $type-success;
+  }
+
+  &.type-info {
+    color: $type-info;
+  }
+}
+
+.log-description {
+  color: $text-light;
+  flex: 1;
+}
+
+.log-status {
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  min-width: 60px;
+  text-align: center;
+  font-size: 0.85rem;
+
+  &.status-done {
+    background: $success-color;
+    color: $text-white;
+  }
+
+  &.status-warning {
+    background: $warning-color;
+    color: $text-white;
+  }
+
+  &.status-error {
+    background: $error-color;
+    color: $text-white;
+  }
+
+  &.status-info {
+    background: $info-color;
+    color: $text-white;
+  }
+
+  &.status-success {
+    background: $success-color;
+    color: $text-white;
+  }
+}

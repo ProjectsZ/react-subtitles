@@ -1,0 +1,44 @@
+// variables
+@use 'sass:color';
+@use '../assets/css/variables' as *;
+
+.platform-selector {
+  display: flex;
+  gap: 8px;
+}
+
+.platform-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: white;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: $text-secondary;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: $light-bg;
+    border-color: color.adjust($border-color, $lightness: -10%);
+  }
+
+  &.active {
+    background: $dark-bg;
+    border-color: $dark-bg;
+    color: white;
+  }
+}
+
+.platform-icon {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.platform-name {
+  font-size: 14px;
+}

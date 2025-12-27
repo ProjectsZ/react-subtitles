@@ -1,0 +1,128 @@
+// variables
+@use 'sass:color';
+@use '../assets/css/variables' as *;
+
+.srt-upload {
+  width: 100%;
+}
+
+.upload-area {
+  width: 100%;
+  min-height: 200px;
+  border: 2px dashed $border-color;
+  border-radius: $radius-lg;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-md;
+  padding: $spacing-3xl;
+  cursor: pointer;
+  transition: all $transition-fast;
+  background: $lighter-bg;
+
+  &:hover {
+    border-color: $primary-color;
+    background: $hover-bg;
+  }
+}
+
+.upload-icon {
+  color: $text-muted;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-text {
+  font-size: $font-md;
+  font-weight: $weight-medium;
+  color: $text-primary;
+  margin: 0;
+}
+
+.upload-specs {
+  font-size: $font-xs;
+  color: $text-muted;
+  margin: 0;
+}
+
+.file-info-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: $spacing-lg;
+  padding: $spacing-lg;
+  background: white;
+  border-radius: $radius-md;
+  border: 1px solid $border-color;
+}
+
+.file-icon {
+  color: $primary-color;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.file-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.file-name {
+  font-size: $font-sm;
+  font-weight: $weight-medium;
+  color: $text-primary;
+  margin: 0;
+  word-break: break-all;
+}
+
+.file-meta {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  font-size: $font-xs;
+  color: $text-secondary;
+}
+
+.file-size {
+  font-weight: $weight-medium;
+}
+
+.file-separator {
+  color: $text-muted;
+}
+
+.file-count {
+  color: $primary-color;
+  font-weight: $weight-medium;
+}
+
+.remove-file {
+  position: absolute;
+  top: $spacing-sm;
+  right: $spacing-sm;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: 1px solid $border-color;
+  border-radius: 50%;
+  color: $text-secondary;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-fast;
+  flex-shrink: 0;
+
+  &:hover {
+    background: $light-bg;
+    border-color: $error-color;
+    color: $error-color;
+  }
+}

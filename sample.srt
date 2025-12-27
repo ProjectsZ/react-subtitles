@@ -1,0 +1,24 @@
+1
+00:00:01,000 --> 00:00:04,000
+Este es el primer subtítulo de ejemplo.
+
+2
+00:00:05,000 --> 00:00:08,500
+Este es el segundo subtítulo
+con múltiples líneas.
+
+3
+00:00:10,000 --> 00:00:13,000
+Tercer subtítulo con <b>etiquetas HTML</b> para prueba.
+
+4
+00:00:15,000 --> 00:00:18,000
+Cuarto subtítulo con caracteres especiales: ¡Hola! ¿Cómo estás?
+
+5
+00:00:20,000 --> 00:00:22,000
+Subtítulo con duración corta.
+
+6
+00:00:25,000 --> 00:00:35,000
+Este es un subtítulo con una duración muy larga que debería generar una advertencia en el análisis.
